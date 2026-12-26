@@ -1,0 +1,7 @@
+.next
+.nx
+dist
+package-lock.json
+next-env.d.ts
+# Rewritten by Next.js
+apps/web/AGENTS.md
