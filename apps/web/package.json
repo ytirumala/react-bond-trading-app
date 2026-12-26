@@ -1,0 +1,22 @@
+{
+  "name": "@react-bond-trading-app/web",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "sourceRoot": "apps/web/src",
+    "name": "web",
+    "targets": {
+      "typecheck": {
+        "command": "next typegen && tsc --noEmit",
+        "options": {
+          "cwd": "apps/web"
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "next": "~16.5.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}

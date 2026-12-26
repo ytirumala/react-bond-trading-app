@@ -1,0 +1,39 @@
+{
+  "name": "@react-bond-trading-app/source",
+  "version": "0.0.0",
+  "scripts": {
+    "dev:web": "nx dev web",
+    "dev:price-feed": "nx serve price-feed",
+    "build": "nx run-many -t build",
+    "typecheck": "nx run-many -t typecheck"
+  },
+  "private": true,
+  "dependencies": {
+    "next": "~16.5.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@nx/esbuild": "24.2.1",
+    "@nx/js": "24.2.1",
+    "@nx/next": "24.2.1",
+    "@nx/node": "^24.2.1",
+    "@nx/workspace": "24.2.1",
+    "@swc-node/register": "~1.11.1",
+    "@swc/cli": "~0.8.1",
+    "@swc/core": "~1.15.5",
+    "@swc/helpers": "~0.5.18",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "esbuild": "^0.27.0",
+    "nx": "24.2.1",
+    "tslib": "^2.3.0",
+    "tsx": "^4.20.5",
+    "typescript": "~6.0.3"
+  },
+  "packageManager": "npm@10.9.9",
+  "workspaces": [
+    "apps/*"
+  ]
+}
